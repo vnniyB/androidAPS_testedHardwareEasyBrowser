@@ -12,7 +12,7 @@
   // Custom domain on the ezebetes.com zone. Wrangler creates the DNS record and certificate.
   // The zone must be active in this Cloudflare account before this deploys.
   "routes": [
-    { "pattern": "aaps-hardware.ezebetes.com", "custom_domain": true }
+    { "pattern": "aaps-tested-hardware.ezebetes.com", "custom_domain": true }
   ],
   // Setting routes flips workers_dev to false by default; keep the old workers.dev URL alive
   // during the move, and keep preview URLs for branch builds.
