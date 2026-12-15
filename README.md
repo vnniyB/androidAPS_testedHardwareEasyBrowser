@@ -1,7 +1,7 @@
 # androidAPS_testedHardwareEasyBrowser
 A beautiful way to browse https://androidaps.readthedocs.io/en/latest/Getting-Started/Phones.html#list-of-tested-phones
 
-Hosted at https://aaps-tested-hardware.ezebetes.com/ (also still at https://vnniyb.github.io/androidAPS_testedHardwareEasyBrowser/)
+Hosted at https://aaps-tested-hardware.ezebetes.com/ (the old GitHub Pages URL redirects there)
 
 ## About This Project
 
