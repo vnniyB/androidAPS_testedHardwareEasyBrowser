@@ -1,6 +1,6 @@
 {
     "name": "androidaps-hardware-browser",
-    "homepage": "https://vnniyb.github.io/androidAPS_testedHardwareEasyBrowser/",
+    "homepage": "https://aaps-tested-hardware.ezebetes.com/",
     "private": true,
     "version": "1.0.0",
     "type": "module",

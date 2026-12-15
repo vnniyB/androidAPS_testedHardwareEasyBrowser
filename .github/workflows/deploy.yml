@@ -13,13 +13,10 @@ jobs:
       - name: Checkout 🛎️
         uses: actions/checkout@v3
 
-      - name: Install and Build 🔧
-        run: |
-          npm ci
-          npm run build
-
       - name: Deploy 🚀
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           branch: gh-pages
-          folder: dist
+          # The site now lives on Cloudflare at aaps-tested-hardware.ezebetes.com.
+          # GitHub Pages only serves a redirect so old links (AAPS docs, translations) keep working.
+          folder: gh-pages-redirect
